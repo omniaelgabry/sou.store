@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>sou.store | تسوق بأناقة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <header class="header">
+    <div class="logo">sou.store</div>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#product-container">المنتجات</a>
+        <a href="https://wa.me/201028678244" target="_blank">تواصل</a>
+    </nav>
+</header>
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>New Collection</h1>
+        <p>اكتشفي أحدث صيحات الموضة مع sou.store</p>
+
+        <button onclick="document.getElementById('product-container').scrollIntoView({behavior:'smooth'})">
+            تسوقي الآن
+        </button>
+    </div>
+
+</section>
+<div class="welcome-section" style="text-align: center; padding: 20px;">
+    <h2 style="color: #4a4a4a; font-family: 'Segoe UI', sans-serif;">مرحباً بك في sou.store</h2>
+    <p style="color: #777; font-size: 16px;">أناقة تليق بكِ.. اكتشفي أحدث صيحات الموضة التي تجمع بين الراحة والجمال.</p>
+</div>
+   <main>
+    
+
+    <!-- الأزرار بجانب بعض -->
+    <section class="categories">
+
+    <div class="category-card" onclick="filterProducts('الكل')">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=500">
+        <h3>الكل</h3>
+    </div>
+
+    <div class="category-card" onclick="filterProducts('قميص')">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500">
+        <h3>قمصان</h3>
+    </div>
+
+    <div class="category-card" onclick="filterProducts('فستان')">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500">
+        <h3>فساتين</h3>
+    </div>
+
+    <div class="category-card" onclick="filterProducts('PANTALOON')">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500">
+        <h3>بناطيل</h3>
+    </div>
+
+</section>
+
+    <section class="products" id="product-container"></section>
+</main>
+
+    <div class="cart-icon" onclick="toggleCart()">🛒</div>
+
+<!-- داخل ملف index.html، ابحثي عن الجزء الخاص بالسلة الجانبية (#side-cart) واستبدلي محتواه بهذا -->
+     <div id="side-cart" class="side-cart">
+         <h3>سلتك</h3>
+         <div id="cart-items" style="height: 300px; overflow-y: auto;"></div>
+         <hr>
+         <div id="total-price" style="font-weight: bold; font-size: 18px;">الإجمالي: 0 جنيه</div>
+    
+         <!-- زر إتمام الطلب -->
+        <button onclick="checkout()" style="width: 100%; background-color: green; color: white; margin-top: 15px;">إتمام الطلب</button>
+        <button onclick="toggleCart()" style="width: 100%; margin-top: 5px;">إغلاق</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

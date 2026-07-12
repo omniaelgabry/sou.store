@@ -1,0 +1,301 @@
+/* 1. التنسيق العام للخلفية */
+body {
+    background-color: #faf7f5; /* اللون الكريمي الناعم */
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* 2. الهيدر */
+header {
+    background-color: white; 
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 18px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:38px;
+    color:#c98fa7;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    padding: 0; 
+}
+
+nav a { 
+    color: white !important; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+/* 3. شكل المنتجات */
+.products { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: center; 
+    padding: 20px; 
+}
+
+.product-card{
+    background: #fff;
+    width: 280px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    transition: .35s;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.product-image { 
+    width: 100%; 
+    height: 320px; 
+    object-fit: cover; 
+    border-radius: 15px; 
+    transition: .4s;
+}
+
+/* 4. السلة الجانبية */
+.side-cart { 
+    position: fixed; 
+    top: 0; 
+    right: -350px; 
+    width: 300px; 
+    height: 100%; 
+    background: white; 
+    transition: 0.3s; 
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1); 
+    padding: 25px; 
+    z-index: 1000; 
+    overflow-y: auto;
+}
+
+.side-cart.active { right: 0; }
+
+.cart-icon { 
+    position: fixed; 
+    bottom: 20px; 
+    left: 20px; 
+    font-size: 30px; 
+    cursor: pointer; 
+    background: #d1b3c4; 
+    color: white; 
+    padding: 10px; 
+    border-radius: 50%; 
+    z-index: 1001; 
+}
+
+/* 5. تنسيق الأزرار */
+button {
+    background-color: #d1b3c4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    display: block;
+    margin: 10px auto;
+}
+
+button:hover {
+    background-color: #b595a8;
+}
+
+/* هذا لضمان ظهور زر إتمام الطلب */
+.side-cart button {
+    display: block !important;
+    width: 90% !important;
+    margin: 20px auto !important;
+}
+
+/* ترتيب أزرار الفلتر */
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* تنسيق أزرار الفلتر */
+.filter-btn {
+    background-color: #d1b3c4;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background-color: #00008B;
+}
+
+/*================ HEADER ================*/
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 70px;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    font-size:35px;
+    color:#d1b3c4;
+    font-weight:bold;
+}
+
+.header nav{
+    display:flex;
+    gap:35px;
+}
+
+.header nav a{
+    text-decoration:none;
+    color:#444;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.header nav a:hover{
+    color:#d1b3c4;
+}
+
+/*================ HERO ================*/
+
+.hero{
+
+    height:500px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+
+    border-radius:0 0 40px 40px;
+}
+
+.hero h1{
+
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+.hero p{
+
+    font-size:22px;
+}
+
+.hero button{
+
+    margin-top:25px;
+
+    background:#d1b3c4;
+
+    padding:15px 35px;
+
+    font-size:18px;
+}
+
+
+.product-card:hover .product-image {
+    transform: scale(1.08);
+}
+
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.category-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+}
+
+.category-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.category-card h3{
+    text-align:center;
+    padding:15px;
+    color:#c98fa7;
+}
+
+.product-card:hover .product-image{
+    transform:scale(1.08);
+}
+
+.product-card h3{
+    font-size:28px;
+    margin-top:15px;
+    color:#444;
+}
+
+
+.product-card p{
+    color:#b67b95;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.details-btn{
+    background:#d7a8bd;
+    color:white;
+    border:none;
+    border-radius:30px;
+    padding:12px 30px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.details-btn:hover{
+    background:#bf88a2;
+}
