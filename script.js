@@ -3,7 +3,7 @@ const products = [
     { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqFCNCvz5YlrOcERNV8h3pvYsxk1jmwIPaAubg" },
     { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqvmwUZxnLfBep7YFVcuXMnA526TP1IlmZ8Jjz" },
     { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqnnWk0m7bwUGEWuKTDMolfsIS4qC26ByLF91t" },
-    { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mq5fgazx1o5qui7rMpZSmhAcv2tfQ49aL0lRTP" },
+    { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqfchtuNW5eMIFL2TXl7dCyi1nUPBtO38kv4Qu" },
     { name: "Ploaze", price: 150, category: "قميص", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mq7EEGjh2LqlF1NER45BpGbHhes68K0wj7ndf9" },
     { name: "Dress", price: 250, category: "فستان", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqUkA5aQRkeGQ7mtg8JEoyaXh1RI9uWLHwB0Ms" },
     { name: "Dress", price: 250, category: "فستان", image: "https://ynn787qihi.ufs.sh/f/Qj6TSP5Fj9mqvYtDhOnLfBep7YFVcuXMnA526TP1IlmZ8Jjz" },
